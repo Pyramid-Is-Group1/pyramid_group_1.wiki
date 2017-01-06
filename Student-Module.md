@@ -1,16 +1,16 @@
 # User Requirements:   
-Editing Profile   
-Resume Download   
-Viewing the feedback of faculty   
+* Editing Profile   
+* Resume Download   
+* Viewing the feedback of faculty   
 
 ***
 
 # Developer Requirements:   
-Student database   
+* Student database   
 
 ***
 
 # Functional Requirements:   
-Data validation   
-CRUD
+* Data validation   
+* CRUD
 
