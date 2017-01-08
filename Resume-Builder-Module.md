@@ -1,6 +1,8 @@
 #USER REQUIREMENTS
- -> creating resume
+ -> creating resume  
+
  -> editing resume
+
  -> deleting resume
 #DEVELOPER REQUIREMENTS
  -> display various details of the user from the database.
