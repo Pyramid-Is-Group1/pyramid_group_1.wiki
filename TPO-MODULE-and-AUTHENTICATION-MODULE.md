@@ -1,38 +1,39 @@
 # **For TPO:**
-# User Requirements:   
+## User Requirements:   
 * View filter options
  
 ***
-# Developer Requirements:   
+## Developer Requirements:   
 * Access to student database  
 
 ***
 
-# Functional Requirements:   
+## Functional Requirements:   
 * retrieve data   
 
 ***
-#Test Cases:
+## Test Cases:
 * Check if the data is retrieved filter
 
 ***
 ***
 
 # **For Authentication:**
-# User Requirements:
+## User Requirements:
 * Login
 * Signup
 
 ***
-# Developer Requirements:
+## Developer Requirements:
 * User table
 
 ***
-# Functional Requirements:
+## Functional Requirements:
 * Taking the user to the pages assigned according to their roles
 
 ***
-#Test Cases:
+## Test Cases:
 * Validation
 * checking username, password are in database or not and giving error messages
 * check if the user is directed to the pages assigned according to their roles
+
