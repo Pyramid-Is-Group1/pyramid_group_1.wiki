@@ -11,6 +11,8 @@
 
  -> design the resume
 
+ -> converting into a pdf
+
 #FUNCTIONAL REQUIREMENTS  
 
  -> retrieving the data  
