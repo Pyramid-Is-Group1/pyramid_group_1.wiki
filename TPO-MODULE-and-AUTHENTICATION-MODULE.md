@@ -1,4 +1,4 @@
-For TPO:
+# **For TPO:**
 # User Requirements:   
 * View filter options
  
@@ -15,7 +15,10 @@ For TPO:
 #Test Cases:
 * Check if the data is retrieved filter
 
-For Authentication:
+***
+***
+
+# **For Authentication:**
 # User Requirements:
 * Login
 * Signup
