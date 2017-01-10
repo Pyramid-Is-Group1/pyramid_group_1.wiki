@@ -1,19 +1,23 @@
 # **For TPO:**
 ## User Requirements:   
-* View filter options
+* View filter options(to filter students)
+* View profile of filtered students
  
 ***
 ## Developer Requirements:   
-* Access to student database  
+* Access to student database
+* Requirements of the TPO to filter students
 
 ***
 
 ## Functional Requirements:   
-* retrieve data   
+* retrieve data according to the filters  
+* View filtered students profiles
 
 ***
 ## Test Cases:
-* Check if the data is retrieved filter
+* Check if the data retrieved is filtered accordingly
+* TPO should be able to see student profiles
 
 ***
 ***
@@ -26,14 +30,16 @@
 ***
 ## Developer Requirements:
 * User table
+* Role of the user to give access
 
 ***
 ## Functional Requirements:
-* Taking the user to the pages assigned according to their roles
+* validation
+* directing the user to the pages according to their roles
 
 ***
 ## Test Cases:
 * Validation
 * checking username, password are in database or not and giving error messages
-* check if the user is directed to the pages assigned according to their roles
+* check if the user is directed to the pages according to their roles
 
