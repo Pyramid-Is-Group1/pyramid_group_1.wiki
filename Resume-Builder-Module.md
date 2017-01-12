@@ -2,14 +2,15 @@
 
  -> creating resume  
 
- -> editing resume
+ -> editing and updating resume
 
- -> deleting resume
+ -> deleting resume using id
+
 #DEVELOPER REQUIREMENTS  
 
- -> display various details of the user from the database.  
+ -> display various details of the user from the database or with his id.  
 
- -> design the resume
+ -> design the resume (Personal , Educational , Technical , Contact details of the user)
 
  -> converting into a pdf
 
