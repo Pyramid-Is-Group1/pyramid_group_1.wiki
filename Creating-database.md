@@ -1,5 +1,5 @@
 1. Create Virtual Environment - python -m venv <env-name>
-2. Activate the <env-name>
+2. Activate the environment
 3. Upgrade pip and setuptools - python -m pip install --upgrade pip , pip install setuptools --upgrade setuptools
 4. Install Pyramid - pip install "pyramid==1.7.3"
 5. Create a project - pcreate -s alchemy <project-name>, cd <project-name>
