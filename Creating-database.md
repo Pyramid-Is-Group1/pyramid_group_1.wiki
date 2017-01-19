@@ -2,7 +2,7 @@
 2. Activate the environment
 3. Upgrade pip and setuptools - python -m pip install --upgrade pip , pip install setuptools --upgrade setuptools
 4. Install Pyramid - pip install "pyramid==1.7.3", pip install SQLAlchemy
-5. Create a project - pcreate -s alchemy <project-name>, cd <project-name>
+5. Create a project - pcreate -s alchemy project-name, cd project-name
 6. Install project in development mode - pip install -e .
 7. Installing test requirements - pip install -e ".[testing]"
    
