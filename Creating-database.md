@@ -12,7 +12,7 @@
 9. Scaffolds include configuration defaults for py.test and test coverage. These configuration files are pytest.ini and .coveragerc, located at the root of your   
    package. Without these defaults, we would need to specify the path to the module on which we want to run tests and coverage.
 
-    py.test --cov=tutorial --cov-report=term-missing tutorial\tests.py -q
+    py.test --cov=projectname --cov-report=term-missing projectname\tests.py -q
 
 10. Configure database MySQL in development.ini
     
@@ -22,7 +22,8 @@
 11. Install either MySQLdb module(not supported in Python 3.5.2). Install PyMySQL - pip install pymysql
 12. Initializing the database
 
-    initialize_tutorial_db development.ini
+    initialize_projectname_db development.ini
 
-13. Start the application - pserve development.ini --reload
+13. Start the application - pserve development.ini 
+if you want to reload -  pserve development.ini --reload
 14. Open http://localhost:6543/ in browser.
