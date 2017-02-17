@@ -16,7 +16,7 @@
 
 10. Configure database MySQL in development.ini
     
-    sqlalchemy.url = mysql+pymysql://root:root@localhost:3306/sampledb
+    sqlalchemy.url = mysql+pymysql://root:root@localhost:3306/sampledb (should create sampledb database in mysql)
     sqlalchemy.pool_recycle = 3600
 
 11. Install either MySQLdb module(not supported in Python 3.5.2). Install PyMySQL - pip install pymysql
